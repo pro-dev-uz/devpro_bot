@@ -1,0 +1,7 @@
+providers = ["python"]
+
+[variables]
+PYTHON_VERSION = "3.12"
+
+[start]
+cmd = "python bot.py"
