@@ -115,11 +115,20 @@ python bot.py
 
 ### Bot Conversation Flow
 ![Bot Start](screenshots/bot_start.png)
+<img width="752" height="1458" alt="image" src="https://github.com/user-attachments/assets/40ad0860-24d9-4dd1-b6cb-fc363b61100c" />
+
 ![Bot Request Process](screenshots/bot_request.png)
+<img width="728" height="1050" alt="image" src="https://github.com/user-attachments/assets/22eca0d1-18da-4800-9399-12a1aededdf8" />
+
 ![Request Confirmed](screenshots/bot_confirmed.png)
+<img width="913" height="1489" alt="image" src="https://github.com/user-attachments/assets/398639b5-3e8f-45e7-b715-4f8f4ec08cbe" />
+
 
 ### Admin Panel
 ![Admin Group Notification](screenshots/admin_group.png)
+<img width="746" height="541" alt="image" src="https://github.com/user-attachments/assets/8d8c9775-2a82-43f2-bc2f-3ac0c97413a1" />
 
 ### Cloud Deployment
 ![Railway Dashboard](screenshots/railway_dashboard.png)
+<img width="1698" height="733" alt="image" src="https://github.com/user-attachments/assets/f5dc716d-8a91-4670-a4a9-58a3fd8aee20" />
+
